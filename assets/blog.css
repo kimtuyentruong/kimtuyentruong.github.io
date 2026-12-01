@@ -683,3 +683,5 @@ html[lang="vi"] .hm-hero h1{line-height:1.12}
 @media (max-width:620px){.pf-flow{grid-template-columns:minmax(0,1fr)}.pf-flow li{flex-direction:row;flex-wrap:wrap;align-items:center;column-gap:14px}.pf-flow .ic{margin:0}.pf-flow b{flex:1;padding-right:36px}.pf-flow .d{flex-basis:100%}}
 .pf-hl b{white-space:normal;font-size:clamp(19px,1.9vw,24px)}
 .pf-case .pf-hl{padding:0;margin:0 0 18px}
+.pf-case > .pf-rep{grid-column:1/-1}
+.pf-rep .pf-hl{margin:0}
