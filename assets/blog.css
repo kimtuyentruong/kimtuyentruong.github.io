@@ -685,3 +685,52 @@ html[lang="vi"] .hm-hero h1{line-height:1.12}
 .pf-case .pf-hl{padding:0;margin:0 0 18px}
 .pf-case > .pf-rep{grid-column:1/-1}
 .pf-rep .pf-hl{margin:0}
+/* 01/12/2026 (Tuyền: bớt box): số ấn tượng không khung, việc đã làm xếp vòng quanh ảnh, logo khách + vai trò */
+.pf-case .pf-hl li{border:none;background:none;border-radius:0;padding:4px 18px;border-left:1px solid var(--line-2)}
+.pf-case .pf-hl li:first-child{border-left:none;padding-left:0}
+.pf-case .pf-hl b{font-size:clamp(22px,2.3vw,30px)}
+.pf-case > .pf-orbit-wrap{grid-column:1/-1}
+.pf-orbit{position:relative;height:calc(420px + var(--n) * 30px);margin-top:8px}
+.pf-orbit-svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.pf-orbit-svg ellipse{fill:none;stroke:rgba(255,138,61,.35);stroke-width:1.2;stroke-dasharray:3 7;vector-effect:non-scaling-stroke;animation:pfSpin 40s linear infinite}
+.pf-orbit-svg line{stroke:rgba(255,138,61,.22);stroke-width:1;vector-effect:non-scaling-stroke}
+@keyframes pfSpin{to{stroke-dashoffset:-200}}
+.pf-core{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);display:flex;flex-direction:column;align-items:center;text-align:center;gap:4px;z-index:2}
+.pf-core img{width:124px;height:124px;border-radius:50%;object-fit:cover;border:3px solid #FF8A3D;box-shadow:0 0 0 8px rgba(255,74,28,.14),0 0 40px rgba(255,74,28,.35)}
+.pf-core b{margin-top:8px;font:800 20px/1.2 var(--display);color:var(--ink)}
+.pf-core span{font-size:13.5px;font-weight:600;color:var(--flame)}
+.pf-orbit ol{list-style:none;margin:0;padding:0}
+.pf-orbit li{position:absolute;width:190px;transform:translate(-50%,-50%);display:flex;flex-direction:column;align-items:center;text-align:center;gap:5px;padding:10px 8px;border-radius:16px;background:rgba(20,16,16,.92);z-index:1}
+.pf-orbit li .ic{display:grid;place-items:center;width:42px;height:42px;border-radius:50%;background:var(--grad);color:#fff;box-shadow:0 6px 18px rgba(255,74,28,.35)}
+.pf-orbit li b{font:700 16.5px/1.25 var(--display);color:var(--ink)}
+.pf-orbit li .d{font-size:13.5px;line-height:1.45;color:#E2D8D1}
+.pf-client{display:flex;flex-direction:column;gap:14px;margin:26px 0 22px}
+.pf-logo{display:flex;align-items:center;justify-content:center;width:100%;max-width:300px;padding:18px 22px;border-radius:18px;background:#F6EFEA}
+.pf-logo img{display:block;width:100%;height:auto;max-height:90px;object-fit:contain}
+.pf-role{margin:0;font:700 18px/1.3 var(--display);color:var(--ink)}
+.pf-role span{display:block;margin-bottom:3px;font:600 12px var(--body);letter-spacing:.1em;text-transform:uppercase;color:var(--flame)}
+@media (max-width:860px){
+  .pf-orbit{height:auto;padding-left:0}
+  .pf-orbit-svg{display:none}
+  .pf-core{position:static;transform:none;flex-direction:row;text-align:left;gap:14px;margin-bottom:18px}
+  .pf-core img{width:72px;height:72px;box-shadow:0 0 0 5px rgba(255,74,28,.14)}
+  .pf-core b{margin:0}
+  .pf-core b,.pf-core span{display:block}
+  .pf-orbit ol{position:relative;padding-left:22px;border-left:2px dashed rgba(255,138,61,.35);margin-left:35px}
+  .pf-orbit li{position:relative;left:auto!important;top:auto!important;transform:none;width:auto;display:grid;grid-template-columns:42px 1fr;column-gap:12px;align-items:start;text-align:left;background:none;padding:8px 0}
+  .pf-orbit li .ic{grid-row:span 2;margin-left:-44px}
+}
+@media (max-width:620px){.pf-case .pf-hl li{border-left:none;padding:12px 0 0;border-top:1px solid var(--line-2)}.pf-case .pf-hl li:first-child{border-top:none;padding-top:0}}
+.pf-case .pf-hl li:nth-child(3n+1){border-left:none;padding-left:0}
+@media (max-width:620px){.pf-case .pf-hl li:nth-child(3n+1){padding-top:12px}.pf-case .pf-hl li:first-child{padding-top:0}}
+@media (max-width:860px){
+  .pf-core{display:grid;grid-template-columns:72px auto;justify-content:start;column-gap:14px;row-gap:2px;align-items:center}
+  .pf-core img{grid-row:span 2}
+  .pf-core b{align-self:end}
+  .pf-core span{align-self:start}
+  .pf-orbit li{display:block;padding:10px 0 12px}
+  .pf-orbit li .ic{position:absolute;left:-45px;top:8px;margin:0;width:40px;height:40px}
+  .pf-orbit li b{display:block;font-size:17px}
+  .pf-orbit li .d{display:block;margin-top:4px;font-size:14.5px}
+}
+@media (min-width:861px) and (max-width:1200px){.pf-orbit li{width:168px}}
