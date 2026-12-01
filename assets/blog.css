@@ -666,3 +666,8 @@ html[lang="vi"] .hm-hero h1{line-height:1.12}
 .pf-links{display:flex;flex-wrap:wrap;align-items:center;gap:16px;margin:4px 0 0}
 @media (max-width:960px){.pf-case > .pf-shots{grid-template-columns:minmax(0,1fr)}}
 @media (max-width:620px){.pf-hl{grid-template-columns:minmax(0,1fr)}}
+/* số tăng trưởng màu xanh lá (Tuyền 01/12/2026) */
+.pf{--grow:linear-gradient(100deg,#86EFAC 0%,#34D399 50%,#10B981 100%)}
+.pf .pf-stats b,.pf-case .big,.pf-hl b{background:var(--grow);-webkit-background-clip:text;background-clip:text;color:transparent}
+.pf-hl li{border-color:rgba(52,211,153,.35);background:rgba(52,211,153,.08)}
+.pf-kw td b{color:#34D399}
