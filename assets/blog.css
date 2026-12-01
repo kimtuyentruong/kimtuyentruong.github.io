@@ -735,3 +735,36 @@ html[lang="vi"] .hm-hero h1{line-height:1.12}
 }
 @media (min-width:861px) and (max-width:1200px){.pf-orbit li{width:168px}}
 .pf-logo.dark{background:#17100D;border:1px solid var(--line-2)}
+/* Portfolio Website: phần kỹ thuật (01/12/2026) */
+.pf-devices{display:flex;align-items:flex-end;justify-content:center;gap:28px}
+.pf-devices figure{margin:0;display:flex;flex-direction:column;align-items:center;gap:10px}
+.pf-devices figcaption{font-size:13.5px;font-weight:600;color:var(--muted)}
+.pf-devices .scr{display:block;overflow:hidden;background:#111;border:10px solid #1B1513;box-shadow:0 0 0 1px var(--line-2),0 24px 60px rgba(0,0,0,.45)}
+.pf-devices img{display:block;width:100%;height:100%;object-fit:cover;object-position:top}
+.pf-devices .desk{flex:0 1 620px}.pf-devices .desk .scr{width:100%;aspect-ratio:16/10;border-radius:14px 14px 6px 6px}
+.pf-devices .tab{flex:0 1 230px}.pf-devices .tab .scr{width:100%;aspect-ratio:3/4;border-radius:22px;border-width:12px}
+.pf-devices .mob{flex:0 1 150px}.pf-devices .mob .scr{width:100%;aspect-ratio:390/844;border-radius:26px;border-width:8px}
+.pf-checks{list-style:none;margin:0 0 36px;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:22px 28px}
+.pf-checks li{display:grid;grid-template-columns:42px 1fr;column-gap:12px;align-items:start}
+.pf-checks .ic{grid-row:span 2;display:grid;place-items:center;width:42px;height:42px;border-radius:50%;background:var(--grad);color:#fff}
+.pf-checks b{font:700 17px/1.3 var(--display);color:var(--ink)}
+.pf-checks span:last-child{font-size:14.5px;line-height:1.55;color:#E2D8D1}
+.pf-tech-wrap{overflow-x:auto;border-top:1px solid var(--line-2);border-bottom:1px solid var(--line-2)}
+.pf-tech{width:100%;min-width:760px;border-collapse:collapse;font-size:14.5px}
+.pf-tech th,.pf-tech td{padding:14px 12px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
+.pf-tech thead th{font-size:12.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--flame);font-weight:700}
+.pf-tech tbody th{font:700 15.5px/1.3 var(--display);color:var(--ink);white-space:nowrap}
+.pf-tech td{color:#E2D8D1;line-height:1.5}
+.pf-tech td b{font:800 20px var(--display);background:var(--grow,linear-gradient(100deg,#86EFAC,#10B981));-webkit-background-clip:text;background-clip:text;color:transparent}
+.pf-note{margin:12px 0 0;font-size:13.5px;color:var(--muted)}
+.pf-code{margin-top:40px;border-radius:16px;overflow:hidden;border:1px solid var(--line-2);background:#0F0B0A}
+.pf-code .bar{display:flex;align-items:center;gap:7px;padding:10px 14px;background:#1B1513;border-bottom:1px solid var(--line)}
+.pf-code .bar i{width:11px;height:11px;border-radius:50%;background:#FF5F57}.pf-code .bar i:nth-child(2){background:#FEBC2E}.pf-code .bar i:nth-child(3){background:#28C840}
+.pf-code .bar span{margin-left:8px;font-size:12.5px;color:var(--muted);font-family:ui-monospace,Menlo,monospace}
+.pf-code pre{margin:0;padding:18px 20px;overflow-x:auto;font:13.5px/1.6 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;color:#E8DED8}
+.pf-code .k{color:#FF9B6A}.pf-code .s{color:#86EFAC}
+.pf-grid .tg .pt{background:rgba(255,138,61,.14);color:#FFB089}
+@media (max-width:760px){.pf-devices{flex-wrap:wrap;gap:18px}.pf-devices .desk{flex-basis:100%}.pf-devices .tab{flex:0 1 46%}.pf-devices .mob{flex:0 1 32%}}
+.pf-devices{display:grid;grid-template-columns:5fr 2fr 1.35fr;align-items:end;gap:26px;max-width:1080px;margin:0 auto}
+.pf-devices .desk,.pf-devices .tab,.pf-devices .mob{flex:none;min-width:0}
+@media (max-width:760px){.pf-devices{grid-template-columns:1.45fr 1fr;gap:16px}.pf-devices .desk{grid-column:1/-1}}
