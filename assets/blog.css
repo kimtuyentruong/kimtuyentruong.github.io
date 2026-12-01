@@ -734,3 +734,4 @@ html[lang="vi"] .hm-hero h1{line-height:1.12}
   .pf-orbit li .d{display:block;margin-top:4px;font-size:14.5px}
 }
 @media (min-width:861px) and (max-width:1200px){.pf-orbit li{width:168px}}
+.pf-logo.dark{background:#17100D;border:1px solid var(--line-2)}
